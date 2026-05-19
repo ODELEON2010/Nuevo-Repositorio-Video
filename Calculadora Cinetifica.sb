@@ -1,0 +1,107 @@
+TextWindow.ForegroundColor = "DarkBlue"
+TextWindow.WriteLine("Oscar De León")
+TextWindow.WriteLine("4to BACO A")
+
+'Color de fondo
+GraphicsWindow.BackgroundColor = "Yellow"
+
+'Tamano de la ventana
+GraphicsWindow.Height = 460
+GraphicsWindow.Width = 320
+
+'borde exterior
+GraphicsWindow.PenColor = "Black"
+GraphicsWindow.DrawRectangle(15, 15, 290, 430)
+
+'Borde del teclado
+GraphicsWindow.DrawRectangle(27, 135, 268, 300)
+GraphicsWindow.DrawRectangle(27, 40, 268, 70)
+
+'boton de maximizar
+GraphicsWindow.CanResize = "no"
+
+'caja de numeros
+caja = Controls.AddTextBox(35,50)
+Controls.SetSize(caja,250,50)
+
+'nombre
+GraphicsWindow.DrawBoundText(25,20,150,"Cientifica")
+
+'Numeros
+cero = Controls.AddButton("0", 135, 395)
+Controls.SetSize(cero,45,35)
+
+uno = Controls.AddButton("1", 85, 350)
+Controls.SetSize(uno,45,35)
+
+dos = Controls.AddButton("2", 135, 350)
+Controls.SetSize(dos,45,35)
+
+tres = Controls.AddButton("3", 185, 350)
+Controls.SetSize(tres,45,35)
+
+cuatro = Controls.AddButton("4", 85, 305)
+Controls.SetSize(cuatro,45,35)
+
+cinco = Controls.AddButton("5", 135, 305)
+Controls.SetSize(cinco,45,35)
+
+seis = Controls.AddButton("6", 185, 305)
+Controls.SetSize(seis,45,35)
+
+siete = Controls.AddButton("7", 85, 260)
+Controls.SetSize(siete,45,35)
+
+ocho = Controls.AddButton("8", 135, 260)
+Controls.SetSize(ocho,45,35)
+
+nueve = Controls.AddButton("9", 185, 260)
+Controls.SetSize(nueve,45,35)
+
+'Operadores matematicos
+
+suma = Controls.AddButton("+", 235, 260)
+Controls.SetSize(suma,45,35)
+
+resta = Controls.AddButton("-", 235, 305)
+Controls.SetSize(resta,45,35)
+
+multiplicacion = Controls.AddButton("×", 235, 350)
+Controls.SetSize(multiplicacion,45,35)
+
+division = Controls.AddButton("÷", 235, 395)
+Controls.SetSize(division,45,35)
+
+igual = Controls.AddButton("=", 185, 395)
+Controls.SetSize(igual,45,35)
+
+punto = Controls.AddButton(".", 85, 395)
+Controls.SetSize(punto,45,35)
+
+limpiar = Controls.AddButton("C", 235, 215)
+Controls.SetSize(limpiar,45,35)
+
+'Funciones cientificas
+pi = Controls.AddButton("π", 35, 260)
+Controls.SetSize(pi,45,35)
+
+exp = Controls.AddButton("exp", 35, 305)
+Controls.SetSize(exp,45,35)
+
+log = Controls.AddButton("log", 35, 350)
+Controls.SetSize(log,45,35)
+
+ln = Controls.AddButton("ln", 35, 395)
+Controls.SetSize(ln,45,35)
+
+raiz = Controls.AddButton("√x", 35, 215)
+Controls.SetSize(raiz,45,35)
+
+cuadrado = Controls.AddButton("x²", 35, 170)
+Controls.SetSize(cuadrado,45,35)
+
+potencia = Controls.AddButton("xʸ", 85, 215)
+Controls.SetSize(potencia,45,35)
+
+factorial = Controls.AddButton("n!", 135, 215)
+Controls.SetSize(factorial,45,35)
